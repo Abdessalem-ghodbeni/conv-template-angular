@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-layout-admin',
-  imports: [],
+  imports: [RouterOutlet],
   templateUrl: './layout-admin.html',
   styleUrl: './layout-admin.scss',
 })
-export class LayoutAdmin {
-
-}
+export class LayoutAdmin {}
